@@ -2,7 +2,7 @@
   "name": "printq",
   "version": "0.1.0",
   "private": true,
-  "description": "Invite-only 3D print requests for a small office \u2014 upload a model, follow it through the print stages.",
+  "description": "Invite-only 3D print requests for a small office — upload a model, follow it through the print stages.",
   "license": "AGPL-3.0-or-later",
   "author": "Danilo Licitra",
   "repository": {
@@ -28,7 +28,6 @@
     "db:down": "docker compose down",
     "db:migrate": "prisma migrate dev",
     "db:studio": "prisma studio",
-    "db:url": "tsx scripts/db-url.ts",
     "db:seed": "tsx prisma/seed.ts",
     "auth:generate": "better-auth generate --config src/lib/auth.ts",
     "verify:auth": "tsx scripts/verify-auth.ts",
@@ -58,17 +57,17 @@
     "seed": "tsx prisma/seed.ts"
   },
   "dependencies": {
-    "@better-auth/passkey": "1.7.1",
+    "@better-auth/passkey": "1.7.16",
     "@prisma/client": "6.19.3",
-    "better-auth": "1.7.1",
+    "better-auth": "1.7.16",
     "fflate": "^0.8.3",
-    "next": "15.5.25",
-    "nodemailer": "10.0.13",
+    "next": "15.5.31",
+    "nodemailer": "10.6.7",
     "react": "19.0.8",
     "react-dom": "19.0.8",
     "resend": "6.22.0",
     "three": "^0.185.1",
-    "zod": "4.4.3"
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "@aws-sdk/client-s3": "^3.1116.0",
